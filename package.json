@@ -1,0 +1,25 @@
+{
+	"name": "genai",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ratneshraj02/GenAI.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "module",
+	"bugs": {
+		"url": "https://github.com/ratneshraj02/GenAI/issues"
+	},
+	"homepage": "https://github.com/ratneshraj02/GenAI#readme",
+	"dependencies": {
+		"dotenv": "^18.0.10",
+		"openai": "^7.74.0"
+	}
+}
